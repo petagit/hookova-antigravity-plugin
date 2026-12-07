@@ -1,0 +1,36 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hookova",
+  "displayName": "Hookova",
+  "version": "1.8.0",
+  "description": "Save short-video hooks, transcribe clips, export board hook guides, make AI images and promo videos, schedule posts, and browse free SFX, music, and LUTs.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Search my Hookova saves and summarize the strongest hooks for my next Short",
+    "Export the hook guide from my Hookova board and start a HyperFrames opening",
+    "List my connected Hookova publishing accounts and what is scheduled this week"
+  ],
+  "author": {
+    "name": "Hookova",
+    "email": "hookovasupport@gmail.com",
+    "url": "https://www.hookova.com"
+  },
+  "homepage": "https://www.hookova.com/guides/mcp-server",
+  "repository": "https://github.com/petagit/hookova-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "hookova",
+    "short-video",
+    "tiktok",
+    "youtube-shorts",
+    "reels",
+    "hook",
+    "storyboard",
+    "transcription",
+    "publishing",
+    "sound-effects",
+    "music",
+    "luts",
+    "mcp"
+  ]
+}
